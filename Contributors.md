@@ -3710,3 +3710,4 @@ Harish K
 - [Prithvi Rajvanshi](https://github.com/PrithviDRajvanshi)
 - [yq04](https://github.com/yq04)
 - [victorhugoabogado-ux](https://github.com/victorhugoabogado-ux)
+- [José Carlos](https://github.com/josecarlosmlz)
